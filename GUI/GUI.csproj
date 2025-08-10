@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8AF975EF-446F-4181-A02A-5A25E49A944D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GUI</RootNamespace>
+    <AssemblyName>GUI</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Book_Manage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Book_Manage.Designer.cs">
+      <DependentUpon>Book_Manage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BorrowCard%28child%29.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BorrowCard%28child%29.Designer.cs">
+      <DependentUpon>BorrowCard%28child%29.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BorrowCard_GUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BorrowCard_GUI.Designer.cs">
+      <DependentUpon>BorrowCard_GUI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainChoUser_GUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainChoUser_GUI.Designer.cs">
+      <DependentUpon>MainChoUser_GUI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainUser.Designer.cs">
+      <DependentUpon>MainUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mian.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mian.Designer.cs">
+      <DependentUpon>Mian.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MuonTra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MuonTra.Designer.cs">
+      <DependentUpon>MuonTra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Muon_Sach_User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Muon_Sach_User.Designer.cs">
+      <DependentUpon>Muon_Sach_User.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PhieuTraForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PhieuTraForm.Designer.cs">
+      <DependentUpon>PhieuTraForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Readers_Manage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Readers_Manage.Designer.cs">
+      <DependentUpon>Readers_Manage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report.Designer.cs">
+      <DependentUpon>Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SinUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SinUp.Designer.cs">
+      <DependentUpon>SinUp.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Book_Manage.resx">
+      <DependentUpon>Book_Manage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BorrowCard%28child%29.resx">
+      <DependentUpon>BorrowCard%28child%29.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BorrowCard_GUI.resx">
+      <DependentUpon>BorrowCard_GUI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainChoUser_GUI.resx">
+      <DependentUpon>MainChoUser_GUI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainUser.resx">
+      <DependentUpon>MainUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Mian.resx">
+      <DependentUpon>Mian.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MuonTra.resx">
+      <DependentUpon>MuonTra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Muon_Sach_User.resx">
+      <DependentUpon>Muon_Sach_User.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PhieuTraForm.resx">
+      <DependentUpon>PhieuTraForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Readers_Manage.resx">
+      <DependentUpon>Readers_Manage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report.resx">
+      <DependentUpon>Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SinUp.resx">
+      <DependentUpon>SinUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BLL\BLL.csproj">
+      <Project>{7737ac1a-324e-4d3a-a9d1-d43fe4edd9d9}</Project>
+      <Name>BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DAL\DAL.csproj">
+      <Project>{8a6c7e51-054a-440c-b0c6-49ad4b489d1b}</Project>
+      <Name>DAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DTO\DTO.csproj">
+      <Project>{076e37c8-60f6-44f1-ab73-fccb1743c855}</Project>
+      <Name>DTO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-1446976987-612x612.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TV.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lovepik-a-reader-sitting-in-a-book-png-image_400174359_wh860.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-beautiful-book-cartoon-illustration-image_1245639.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Thu-vien-700.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\e5161aaf9c472244452cd64025d94cc8.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %284%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %284%291.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
